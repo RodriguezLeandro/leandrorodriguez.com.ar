@@ -54,9 +54,11 @@ está marcado en los comentarios del HTML con `[VERIFICAR]` y `[FALTA INFORMACI�
 - [ ] **¿Publicar el CV en PDF para descarga?** Contiene el teléfono; requiere confirmación.
 - [ ] `og-cover.jpg` (1200×630) dedicada para compartir en redes (hoy usa el retrato)
 - [ ] **Actuación**: detalles de Juglares, obras y personajes (sin inventar) + fotos
-- [ ] **Bachata**: fecha de inicio, academias/profesores, nombre y estado exacto del instructorado, videos
+- [x] **Bachata**: instructor recibido en Sinergia (diciembre 2026); academias y videos publicados
+- [ ] **Bachata**: fecha de inicio y nombres de profesores (con su permiso)
 - [x] **Proyectos**: laboratorio de shaders + ShootBossBunnyes, challenge de Mercado Libre y este sitio
 - [ ] **Proyectos**: sumar VR, contenido o actuación cuando haya proyectos reales con enlace
 
-> Nota de precisión (según el contexto maestro): no se te presenta como instructor de bachata mientras
-> curses el instructorado, ni se afirma que dejaste la programación o que vivís de la bachata.
+> Nota de precisión (según el contexto maestro): desde diciembre de 2026 se te presenta como instructor
+> de bachata recibido en Sinergia. No se afirma que tengas alumnos de bachata, que dejaste la programación
+> ni que vivís de la bachata.
